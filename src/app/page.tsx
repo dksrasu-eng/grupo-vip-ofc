@@ -11,7 +11,7 @@ export default function Home() {
   const profileImage = PlaceHolderImages.find(p => p.id === 'profile-pic-woman');
 
   const socialLinks = [
-    { name: 'GRUPO VIP 🔥', href: '#', icon: <TelegramIcon className="w-6 h-6" /> },
+    { name: 'GRUPO VIP 🔥', href: 'https://t.me/ZonaaDosVazadinhosbot', icon: <TelegramIcon className="w-6 h-6" /> },
   ];
 
   return (
