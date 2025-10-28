@@ -73,7 +73,7 @@ export default function Home() {
             <a href="https://www.instagram.com/maryzinha.diass/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-white transition-colors hover:text-accent">
               <Instagram className="w-7 h-7" />
             </a>
-            <a href="#" aria-label="X" className="text-white transition-colors hover:text-accent">
+            <a href="https://x.com/maryzinhadiass?s=21" target="_blank" rel="noopener noreferrer" aria-label="X" className="text-white transition-colors hover:text-accent">
               <XLogoIcon className="w-6 h-6" />
             </a>
           </div>
