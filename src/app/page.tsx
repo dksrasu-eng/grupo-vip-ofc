@@ -46,7 +46,7 @@ export default function Home() {
             MARY DIAS
           </h1>
           <p className="mt-2 text-base text-gray-200">
-            Welcome! Linking my world 🌍
+            SEJAM BEM-VINDOS
           </p>
         </header>
 
