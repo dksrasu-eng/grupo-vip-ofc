@@ -22,7 +22,7 @@ export default function Home() {
           src={bgImage.imageUrl}
           alt={bgImage.description}
           fill
-          className="object-cover object-center blur-sm"
+          className="object-cover object-center"
           data-ai-hint={bgImage.imageHint}
           priority
         />
