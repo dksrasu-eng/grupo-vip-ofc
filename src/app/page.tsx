@@ -1,7 +1,7 @@
 import Image from 'next/image';
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
-import { Instagram, Mail } from 'lucide-react';
+import { Instagram } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import TelegramIcon from '@/components/icons/telegram';
 import XLogoIcon from '@/components/icons/x-logo';
@@ -75,9 +75,6 @@ export default function Home() {
             </a>
             <a href="#" aria-label="X" className="text-white transition-colors hover:text-accent">
               <XLogoIcon className="w-6 h-6" />
-            </a>
-            <a href="#" aria-label="Email" className="text-white transition-colors hover:text-accent">
-              <Mail className="w-7 h-7" />
             </a>
           </div>
           <p className="text-xs text-gray-300">Site seguro</p>
