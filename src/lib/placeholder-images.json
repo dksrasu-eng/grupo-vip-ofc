@@ -1,3 +1,16 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "background-woman-red",
+      "description": "A young woman in elegant red attire lying on a bed with plants and pillows, looking confidently at the camera.",
+      "imageUrl": "https://images.unsplash.com/photo-1664096400230-508e2707bc65?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHx3b21hbiUyMHJlZHxlbnwwfHx8fDE3NjE2MTAzMzJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman red"
+    },
+    {
+      "id": "profile-pic-woman",
+      "description": "A stylish woman for the profile picture",
+      "imageUrl": "https://images.unsplash.com/photo-1751399566412-ad1194241c5c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHx3b21hbiUyMHN0eWxpc2h8ZW58MHx8fHwxNzYxNjEwMzMyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "woman stylish"
+    }
+  ]
 }
