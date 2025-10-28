@@ -22,7 +22,7 @@ export default function Home() {
           src={bgImage.imageUrl}
           alt={bgImage.description}
           fill
-          className="absolute inset-0 w-full h-full object-cover object-center"
+          className="absolute inset-0 object-cover object-center w-full h-full"
           data-ai-hint={bgImage.imageHint}
           priority
         />
@@ -35,7 +35,7 @@ export default function Home() {
       {/* Main Content */}
       <main className="relative z-10 flex flex-col items-center justify-between w-full max-w-sm min-h-screen px-6 py-8 sm:px-8">
         {/* Header */}
-        <header className="flex flex-col items-center text-center mt-8">
+        <header className="flex flex-col items-center mt-8 text-center">
           <Avatar className="w-24 h-24 border-2 border-white">
             {profileImage && (
               <AvatarImage src={profileImage.imageUrl} alt={profileImage.description} data-ai-hint={profileImage.imageHint} />
