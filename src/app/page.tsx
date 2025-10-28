@@ -71,7 +71,7 @@ export default function Home() {
         {/* Footer */}
         <footer className="flex flex-col items-center gap-6 mb-4">
           <div className="flex items-center gap-6">
-            <a href="#" aria-label="Instagram" className="text-white transition-colors hover:text-accent">
+            <a href="https://www.instagram.com/maryzinha.diass/" target="_blank" rel="noopener noreferrer" aria-label="Instagram" className="text-white transition-colors hover:text-accent">
               <Instagram className="w-7 h-7" />
             </a>
             <a href="#" aria-label="X" className="text-white transition-colors hover:text-accent">
