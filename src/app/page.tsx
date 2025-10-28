@@ -43,7 +43,7 @@ export default function Home() {
             <AvatarFallback>BL</AvatarFallback>
           </Avatar>
           <h1 className="mt-4 text-2xl font-bold text-white font-headline">
-            Baddiemi links
+            MARY DIAS
           </h1>
           <p className="mt-2 text-base text-gray-200">
             Welcome! Linking my world 🌍
