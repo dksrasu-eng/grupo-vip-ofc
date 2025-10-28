@@ -13,7 +13,6 @@ export default function Home() {
 
   const socialLinks = [
     { name: 'GRUPO VIP 🔥', href: '#', icon: <TelegramIcon className="w-6 h-6" /> },
-    { name: 'MY WISHLIST', href: '#', icon: null },
   ];
 
   return (
