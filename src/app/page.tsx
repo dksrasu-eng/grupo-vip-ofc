@@ -4,7 +4,6 @@ import { Button } from '@/components/ui/button';
 import { Instagram, Mail } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import TelegramIcon from '@/components/icons/telegram';
-import WhatsAppIcon from '@/components/icons/whatsapp';
 import XLogoIcon from '@/components/icons/x-logo';
 
 export default function Home() {
@@ -76,9 +75,6 @@ export default function Home() {
             </a>
             <a href="#" aria-label="X" className="text-white transition-colors hover:text-accent">
               <XLogoIcon className="w-6 h-6" />
-            </a>
-            <a href="#" aria-label="WhatsApp" className="text-white transition-colors hover:text-accent">
-              <WhatsAppIcon className="w-7 h-7" />
             </a>
             <a href="#" aria-label="Email" className="text-white transition-colors hover:text-accent">
               <Mail className="w-7 h-7" />
