@@ -7,7 +7,7 @@ import TelegramIcon from '@/components/icons/telegram';
 import XLogoIcon from '@/components/icons/x-logo';
 
 export default function Home() {
-  const bgImage = PlaceHolderImages.find(p => p.id === 'background-woman-red');
+  const bgImage = PlaceHolderImages.find(p => p.id === 'background-woman-purple-lingerie');
   const profileImage = PlaceHolderImages.find(p => p.id === 'profile-pic-woman');
 
   const socialLinks = [
