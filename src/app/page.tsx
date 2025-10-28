@@ -1,10 +1,10 @@
-/* eslint-disable @next/next/no-img-element */
 import { Avatar, AvatarFallback, AvatarImage } from '@/components/ui/avatar';
 import { Button } from '@/components/ui/button';
 import { Instagram } from 'lucide-react';
 import { PlaceHolderImages } from '@/lib/placeholder-images';
 import TelegramIcon from '@/components/icons/telegram';
 import XLogoIcon from '@/components/icons/x-logo';
+import Image from 'next/image';
 
 export default function Home() {
   const bgImage = PlaceHolderImages.find(p => p.id === 'background-woman-purple-lingerie');
@@ -18,11 +18,13 @@ export default function Home() {
     <div className="relative flex flex-col items-center w-full min-h-screen bg-background text-foreground animate-in fade-in duration-1000">
       {/* Background Image */}
       {bgImage && (
-        <img
+        <Image
           src={bgImage.imageUrl}
           alt={bgImage.description}
+          fill
           className="absolute inset-0 w-full h-full object-cover object-center"
           data-ai-hint={bgImage.imageHint}
+          priority
         />
       )}
 
